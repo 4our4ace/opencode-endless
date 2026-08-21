@@ -1,0 +1,30 @@
+{
+  "name": "opencode-endless",
+  "version": "1.0.0",
+  "description": "An OpenCode agent that continues work cycles until stopped.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/4our4ace/opencode-endless.git"
+  },
+  "homepage": "https://github.com/4our4ace/opencode-endless#readme",
+  "bugs": {
+    "url": "https://github.com/4our4ace/opencode-endless/issues"
+  },
+  "engines": {
+    "opencode": ">=1.18.20 <2"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js"
+  }
+}
