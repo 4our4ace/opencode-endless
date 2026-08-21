@@ -13,9 +13,11 @@ opencode plugin --global opencode-endless@github:4our4ace/opencode-endless#v1.0.
 
 Restart OpenCode after installing so it loads the plugin.
 
-## Use
+## Use the agent
 
-Start a task with `/endless <task>`. After each completed work cycle, Endless mode asks `What should we do next?`. Select **Stop endless mode** to finish, or enter custom text for the next task.
+`endless` is a primary agent. Select it, then start a normal prompt. `/endless <task>` is an optional shortcut that starts the same agent with a task.
+
+After each completed work cycle, Endless mode asks `What should we do next?`. Select **Stop endless mode** to finish, or enter custom text for the next task.
 
 Endless mode does not guarantee task completion, prevent errors, or replace user review. It only coordinates successive work cycles through OpenCode's built-in question tool.
 
